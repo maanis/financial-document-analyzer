@@ -1,0 +1,38 @@
+# Core - keep crewai at 0.130.0 as specified
+crewai
+crewai-tools
+
+# Web framework
+fastapi
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# PDF loading
+langchain-community==0.2.5
+pypdf
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Bonus: Queue Worker
+celery==5.3.6
+redis==5.0.4
+
+# Bonus: Database (MongoDB)
+pymongo==4.7.2
+
+# LLM - Gemini
+google-generativeai
+litellm
+apscheduler
+
+# Data & utilities
+numpy==1.26.4
+pandas==2.2.2
+
+# Let crewai/litellm resolve these — pinning causes conflicts
+openai
+pydantic
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
